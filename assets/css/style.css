@@ -1,0 +1,93 @@
+body{
+	font-family: sans-serif;
+	background: #28b5ed;
+	background: linear-gradient(90deg, rgba(40, 181, 237, 1) 0%, rgba(87, 104, 199, 1) 50%, rgba(76, 163, 245, 1) 100%);
+}
+ 
+h1{
+	text-align: center;
+	/*ketebalan font*/
+	font-weight: 300;
+}
+ 
+.tulisan_login{
+	text-align: center;
+	color: rgb(83, 80, 80);
+
+}
+ 
+.kotak_login{
+	width: 350px;
+	background: white;
+	/*meletakkan form ke tengah*/
+	margin: 80px auto;
+	padding: 30px 20px;
+	border-radius: 15px;
+}
+ 
+.mt-2{
+	margin-top: 10px;
+}
+label{
+	font-size: 11pt;
+	color: rgb(70, 67, 67);
+
+}
+.error-login{
+	width: auto;
+	margin: 0 auto;
+	color: rgb(228, 51, 51);
+	background-color: #ffefef;
+	text-align: center;
+	padding: 10px;
+	border-radius: 5px;
+	margin-bottom: 10px;
+}
+ 
+.form_login{
+	/*membuat lebar form penuh*/
+	box-sizing : border-box;
+	width: 100%;
+	padding: 10px;
+	font-size: 11pt;
+	border: 1px solid #DDD;
+	border-radius: 5px;
+}
+ 
+.tombol_login{
+	background: #6c7fe7;
+	color: white;
+	font-size: 11pt;
+	width: 100%;
+	border: none;
+	border-radius: 3px;
+	padding: 10px 20px;
+	cursor: pointer;
+}
+.tombol_login:hover{
+	background: #5768C7;
+	color: white;
+
+}
+
+.logo img{
+	width: 200px;
+}
+
+ 
+.link{
+	color: #232323;
+	text-decoration: none;
+	font-size: 10pt;
+}
+
+.invalid-feedback p{
+
+	color: rgb(228, 51, 51);
+	font-size: 12px;
+	padding: 5px;
+	margin-top: 1px;
+	border-radius: 5px;
+	margin-bottom: 0;;
+
+}
